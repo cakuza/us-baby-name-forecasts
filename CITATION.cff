@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite them as below."
+type: dataset
+title: "US baby name forecasts: rising names for 2027 and AI predictions for 2030-2050"
+authors:
+  - name: "BabyNameScore"
+    website: "https://www.babynamescore.com"
+url: "https://www.babynamescore.com/baby-names-rising-2027"
+license: CC-BY-4.0
+date-released: 2026-12-18
+version: "1.0.0"
+keywords: [baby names, SSA, forecast, open data, LLM]
